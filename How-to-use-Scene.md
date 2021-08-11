@@ -27,5 +27,5 @@ void MyScene::update(sf::Time dt) {
 
 Draw is a base class function that you must override. This function will be called each time we travel through the game loop, and is responsible for drawing any objects that you want visible during this frame to the window, which is passed in. In most cases this will simply involve calling the draw function on any objects that are a part of your scene.
 
-## When collisions have been implemented, this section will hopefully be updated
+## When collisions have been implemented, this section will be updated
 
