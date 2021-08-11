@@ -1,6 +1,6 @@
 # Directory
 
-## [Component overview of FarOut] (https://github.com/SpaceGameTeam/FarOut/wiki/Component-Overview-of-FarOut)
+## [Component overview of FarOut](https://github.com/SpaceGameTeam/FarOut/wiki/Component-Overview-of-FarOut)
 
 A high level overview of the FarOut set of tools
 
