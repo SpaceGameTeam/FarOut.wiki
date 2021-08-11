@@ -1,3 +1,13 @@
-Here's our [diagram](https://lucid.app/lucidchart/d84ca1d6-f53c-49da-b8b0-59f59d367b10/edit?shared=true&page=0_0#) of class inheritance and ownership.
+# Directory
 
-Inspiration for our ship is NASA's [Mercury-Redstone 3](https://en.wikipedia.org/wiki/Project_Mercury#/media/File:NASA_spacecraft_comparison.jpg), the spacecraft for Project Mercury's first crewed flight.
+## [Component overview of FarOut] (https://github.com/SpaceGameTeam/FarOut/wiki/Component-Overview-of-FarOut)
+
+A high level overview of the FarOut set of tools
+
+## [How to use System] (https://github.com/SpaceGameTeam/FarOut/wiki/How-to-use-System)
+
+A basic guide on how to use the System features of FarOut as a developer
+
+## [How to use Scene] (https://github.com/SpaceGameTeam/FarOut/wiki/How-to-use-Scene)
+
+An introduction to creating and using your own scenes in FarOut as a developer
